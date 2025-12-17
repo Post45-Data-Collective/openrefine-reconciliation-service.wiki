@@ -4,6 +4,9 @@ This document describes the main configuration options available in the BookReco
 
 ## Main Config Options
 
+<img width="1377" height="1186" alt="image" src="https://github.com/user-attachments/assets/c10d4d3c-1b0e-4719-937b-a3b09d7b4ec1" />
+
+
 These settings control the core behavior of the reconciliation service and can be configured via the web interface on the Home tab.
 
 ### Title Matching Behavior
@@ -76,6 +79,9 @@ Controls whether subtitles are stripped from title strings before matching.
 ---
 
 ## Cluster Quality Score
+
+<img width="1384" height="279" alt="image" src="https://github.com/user-attachments/assets/135db06d-5674-427c-9599-d66ef8316e80" />
+
 
 These settings control how strict the fuzzy matching threshold needs to be for a result to be included in a cluster. Each data source (Library of Congress, Google Books, and OCLC/WorldCat) has its own independent quality score setting.
 
