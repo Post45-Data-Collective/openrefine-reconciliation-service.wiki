@@ -132,3 +132,21 @@ The service uses [token sort ratio](https://github.com/seatgeek/thefuzz#token-so
 
 ---
 
+# HathiTrust Database
+
+Before you use HathiTrust as a service you need to build the Database. Under the HathiTrust Config you will see:
+
+<img width="1294" height="446" alt="image" src="https://github.com/user-attachments/assets/cdcf2a8e-e6b9-4817-8dff-514d529e5d09" />
+
+Simply click the Build Database button. It will go through the process of building the 5GB local database:
+
+<img width="685" height="438" alt="image" src="https://github.com/user-attachments/assets/0a166979-95eb-4406-b3e7-fb89ada49770" />
+
+You cannot use the HathiTrust as a service until you do this step.
+
+
+
+
+
+
+
